@@ -1,6 +1,6 @@
 %define name unignuplot
 %define version 2.0
-%define release 9
+%define release 10
 %define subversion D
 
 Summary:	Simplify the command line interface with GNUPlot
@@ -11,7 +11,7 @@ Group:		System/Libraries
 License:	GPL
 Source:		%{name}-%{version}.0%{subversion}.tar.bz2
 
-URL:		https://www.fltk.org
+URL:		https://www.fltk.org/
 BuildRoot:	%_tmppath/%name-%version-%release-root
 Requires:	tk, gnuplot
 BuildArch:	noarch
